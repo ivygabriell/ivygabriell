@@ -9,7 +9,6 @@
  
 <br/>
 <br/>
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  
 </div>
 <br/>
@@ -19,7 +18,6 @@ Sou Desenvolvedor Backend com foco em Java e Spring Boot, desenvolvendo aplicaç
  
 <br/>
 <div align="center">
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  
 <br/>
 ### Stack
