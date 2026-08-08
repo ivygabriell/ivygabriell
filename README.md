@@ -1,9 +1,7 @@
 <br/>
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  
 <br/>
 </div>
-### Sobre mim
  
 Sou Desenvolvedora Backend com foco em Java e Spring Boot, desenvolvendo aplicações robustas, APIs REST e soluções voltadas para boas práticas de engenharia de software.
  
@@ -15,10 +13,8 @@ Estou em constante evolução técnica, aprofundando meus conhecimentos em APIs 
  
 <br/>
 <div align="center">
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  
 <br/>
-### Stack
  
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,git,github&theme=light&perline=7" alt="Tech stack"/>
 <br/>
