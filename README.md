@@ -1,21 +1,27 @@
-<div align="center"> <br/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2000&pause=1000&color=6B7280&center=true&vCenter=true&width=200&height=60&lines=%3C%2F%3E;%3C%2F%3E+%E2%9C%93" alt="symbol"/> <br/> <br/>
+<div align="center"> <br/>
+ivygabriel
+
+<sub>Desenvolvedora Backend · Java & Spring Boot · Aprendendo todos os dias</sub>
+
+<br/> <br/> <img src="https://img.shields.io/badge/Backend-Java-F85149?style=flat-square&labelColor=161B22"/> <img src="https://img.shields.io/badge/Framework-Spring_Boot-F85149?style=flat-square&labelColor=161B22"/> <img src="https://img.shields.io/badge/Foco-Clean_Code-F85149?style=flat-square&labelColor=161B22"/> <img src="https://img.shields.io/badge/Objetivo-Backend_Júnior-F85149?style=flat-square&labelColor=161B22"/> <br/> <br/> </div>
+
+Linguagens   Show Image Show Image
+
+Banco de dados   Show Image Show Image
+
+Ferramentas   Show Image Show Image Show Image Show Image
+
+<br/> <div align="center">
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<br/> <img src="https://skillicons.dev/icons?i=java,python&theme=light" alt="Linguagens"/> <br/> <br/>
+📊 GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api?username=ivygabriel&show_icons=true&hide_title=true&hide_border=true&theme=dark&bg_color=0D1117&title_color=F85149&icon_color=F85149" height="150"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivygabriel&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=F85149" height="150"/> <br/> <img src="https://github-readme-streak-stats.herokuapp.com/?user=ivygabriel&theme=dark&hide_border=true&background=0D1117&ring=F85149&fire=F85149&currStreakLabel=F85149"/> <br/> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=ivygabriel&theme=github-compact&bg_color=0D1117&color=F85149&line=F85149&point=ffffff&hide_border=true" width="100%"/> <br/>
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<br/> <img src="https://skillicons.dev/icons?i=spring&theme=light" alt="Frameworks"/> <br/> <br/>
+<br/> <a href="https://www.linkedin.com/in/ivygabriel"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/> </a> &nbsp; <a href="mailto:ivy.gabriel@icloud.com"> <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/> </a> <br/> <br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<sub>code, café e curiosidade infinita por aprender algo novo</sub>
 
-<br/> <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=light" alt="Banco de dados"/> <br/> <br/>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-<br/> <img src="https://skillicons.dev/icons?i=docker,git,github&theme=light" alt="Ferramentas"/> <br/> <br/>
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-<br/> <a href="https://www.linkedin.com/in/ivygabriel"> <img src="https://skillicons.dev/icons?i=linkedin&theme=light" alt="LinkedIn"/> </a> &nbsp;&nbsp; <a href="mailto:ivy.gabriel@icloud.com"> <img src="https://skillicons.dev/icons?i=gmail&theme=light" alt="Email"/> </a> <br/> <br/> </div>
+</div>
