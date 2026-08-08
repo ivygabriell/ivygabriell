@@ -1,25 +1,21 @@
-<br/>
- 
-<br/>
-</div>
- 
-Sou Desenvolvedora Backend com foco em Java e Spring Boot, desenvolvendo aplicações robustas, APIs REST e soluções voltadas para boas práticas de engenharia de software.
- 
-Possuo experiência com Java, Spring Boot, SQL, PostgreSQL, MySQL, Docker, Git e GitHub, aplicando esses conhecimentos no desenvolvimento de projetos pessoais e profissionais.
- 
-Busco escrever código limpo, organizado e de fácil manutenção, seguindo princípios como Clean Code e arquitetura em camadas.
- 
-Estou em constante evolução técnica, aprofundando meus conhecimentos em APIs REST, banco de dados, testes, estruturas de dados e arquitetura de software. Busco uma oportunidade como Desenvolvedora Backend Júnior, onde eu possa contribuir com soluções de qualidade, aprender com profissionais experientes e crescer continuamente na área.
- 
-<br/>
-<div align="center">
- 
-<br/>
- 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,git,github&theme=light&perline=7" alt="Tech stack"/>
-<br/>
-<br/>
-<sub>Ivy Gabriel · 2026</sub>
- 
-</div>
- 
+<div align="center"> <br/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2000&pause=1000&color=6B7280&center=true&vCenter=true&width=200&height=60&lines=%3C%2F%3E;%3C%2F%3E+%E2%9C%93" alt="symbol"/> <br/> <br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br/> <img src="https://skillicons.dev/icons?i=java,python&theme=light" alt="Linguagens"/> <br/> <br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br/> <img src="https://skillicons.dev/icons?i=spring&theme=light" alt="Frameworks"/> <br/> <br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br/> <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=light" alt="Banco de dados"/> <br/> <br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br/> <img src="https://skillicons.dev/icons?i=docker,git,github&theme=light" alt="Ferramentas"/> <br/> <br/>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br/> <a href="https://www.linkedin.com/in/ivygabriel"> <img src="https://skillicons.dev/icons?i=linkedin&theme=light" alt="LinkedIn"/> </a> &nbsp;&nbsp; <a href="mailto:ivy.gabriel@icloud.com"> <img src="https://skillicons.dev/icons?i=gmail&theme=light" alt="Email"/> </a> <br/> <br/> </div>
