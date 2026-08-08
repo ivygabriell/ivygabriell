@@ -1,6 +1,6 @@
 <div align="center">
 <br/>
-# Ivy Gabriel
+ Ivy Gabriel
  
 <sub>Desenvolvedor Backend · Java & Spring Boot</sub>
  
