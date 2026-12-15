@@ -67,4 +67,4 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Ivy Gabriel · 2026"/>
+<img src="./assets/footer.svg" width="100%" alt="Boneco pixelado de Ivy Gabriel dando tchau e dizendo: vamos construir algo juntos?"/>
