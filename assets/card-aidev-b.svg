@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="68" viewBox="0 0 150 68" role="img" aria-label="Como usar">
+<path d="M-1 -1H149.25V51.25A16 16 0 0 1 133.25 67.25H-1Z" fill="#0b0c10"/><path d="M149.25 -1V51.25A16 16 0 0 1 133.25 67.25H-1" fill="none" stroke="#1f2027"/><rect x="4.5" y="10.5" width="121" height="33" rx="16.5" fill="#f08a3c" fill-opacity=".08" stroke="#f08a3c" stroke-opacity=".55"/><text x="94" y="31.5" text-anchor="end" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffb98a">Como usar</text><path d="M104 31 L112 23 M106 23 H112 V29" fill="none" stroke="#ffb98a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

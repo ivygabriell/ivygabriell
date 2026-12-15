@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel — Desenvolvedor Backend · Java & Spring Boot"/>
+  <img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Desenvolvedor Backend · Java & Spring Boot"/>
 </div>
 
 <br/>
@@ -11,23 +11,31 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 ### ⚡ Destaques
 
 - **Sustentação de APIs:** suporte a APIs e integrações em produção, com investigação de incidentes por análise de logs (Postman e Kibana).
-- **Hackathon:** 1º lugar no Startup Weekend com o time da AutoCare — validação da ideia, MVP e pitch em 72 horas de imersão, com prêmio de R$ 6.000.
+- **Hackathon:** 1º lugar no Startup Weekend com o time da AutoCare: validação da ideia, MVP e pitch em 72 horas de imersão, com prêmio de R$ 6.000 ([post no LinkedIn](https://www.linkedin.com/posts/ivygabriel_startupweekend-ai-innovation-share-7457578131248357376-gXfv/)).
 - **IA aplicada ao desenvolvimento:** criei o AI Development, um método de desenvolvimento para o Claude Code distribuído como plugin.
 - **Estudo contínuo:** 116 horas de cursos na Alura (Java, C#, POO, APIs REST, HTTP, Git e redes).
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Projeto em destaque
+### Projetos
 
-<img src="./assets/ivypay.svg" width="100%" alt="IvyPay — projeto em destaque, em desenvolvimento. O código ainda não foi publicado; a descrição, as funcionalidades, as tecnologias e o link do repositório entram aqui quando ele estiver no GitHub."/>
+<p align="center">
+  <img src="./assets/card-ivypay-top.svg" width="32%" align="top" alt="IvyPay, projeto em destaque, em desenvolvimento. O código ainda não foi publicado; detalhes, tecnologias e link entram aqui em breve."/>
+  <a href="https://github.com/ivygabriell/AI-Development" title="AI Development"><img src="./assets/card-aidev-top.svg" width="32%" align="top" alt="AI Development: método de desenvolvimento com IA para o Claude Code, com teste primeiro e um PR por tarefa"/></a>
+  <br/>
+  <img src="./assets/card-ivypay-a.svg" width="16%" align="top" alt="IvyPay em breve"/><img src="./assets/card-ivypay-b.svg" width="16%" align="top" alt="Repositório do IvyPay ainda não publicado"/>
+  <a href="https://github.com/ivygabriell/AI-Development" title="Código do AI Development"><img src="./assets/card-aidev-a.svg" width="16%" align="top" alt="Ver código do AI Development"/></a><a href="https://github.com/ivygabriell/AI-Development#como-usar" title="Como usar o AI Development"><img src="./assets/card-aidev-b.svg" width="16%" align="top" alt="Como usar o AI Development"/></a>
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### Linguagens e ferramentas
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,sqlite,docker,elasticsearch,postman,git,github&theme=dark&perline=10" alt="Java, Spring Boot, PostgreSQL, MySQL, SQLite, Docker, Elasticsearch, Postman, Git e GitHub"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,sqlite,docker,elasticsearch,postman,git,github,nodejs&theme=dark&perline=11" alt="Java, Spring Boot, PostgreSQL, MySQL, SQLite, Docker, Elasticsearch, Postman, Git, GitHub e Node.js"/>
 </a>
+<br/>
+<img src="./assets/stack-extra.svg" alt="Oracle, gRPC, Kibana, Jira, Claude Code e MCP"/>
 
 <br/>
 
@@ -39,17 +47,9 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 - **Frameworks e APIs:** Spring Boot, REST APIs, gRPC
 - **Bancos de dados:** SQL, PostgreSQL, MySQL, Oracle, SQLite
 - **Ferramentas e observabilidade:** Docker, Git, GitHub, Postman, Elasticsearch, Kibana, Jira
-- **IA no desenvolvimento:** LLMs, Prompt Engineering, Context Engineering, RAG, agentes de IA, Spec-Driven Development, Claude Code, MCP
+- **IA no desenvolvimento:** LLMs, Prompt Engineering, Context Engineering, RAG, AI Agents, arquitetura de agentes de IA, Agent Harness Engineering, Spec-Driven Development, Agentic Coding, Claude Code, MCP
 - **Práticas:** SOLID, Scrum, Kanban
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-### Mais projetos
-
-| Projeto | Stack |
-|---|---|
-| [Banking System](https://github.com/ivygabriell/Banking-System) | Java · POO |
-| [AI Development](https://github.com/ivygabriell/AI-Development) | Claude Code · Node.js |
+- **Idiomas:** Português e Inglês
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
