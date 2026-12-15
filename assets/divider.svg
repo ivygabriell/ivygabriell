@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="divisor">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2C4CFD" stop-opacity="0"/><stop offset="0.5" stop-color="#9fc7ff"/><stop offset="1" stop-color="#2C4CFD" stop-opacity="0"/></linearGradient>
+<style>
+.m { animation: m 3.8s cubic-bezier(.65,0,.35,1) infinite; }
+@keyframes m { from { transform: translateX(-260px); } to { transform: translateX(1200px); } }
+.d { animation: d 1.6s ease-in-out infinite; }
+@keyframes d { 50% { opacity: .2; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .scan, .edge, .m { display: none; } .cb { fill: #1a2c9e !important; } .cl { fill: #5a73c9 !important; } }
+</style>
+</defs>
+<line x1="20" y1="14" x2="1180" y2="14" stroke="#2a2c34" stroke-width="1"/>
+<rect class="m" x="0" y="13" width="260" height="2" rx="1" fill="url(#b)"/>
+<rect x="595.0" y="9" width="10" height="10" rx="2" fill="#0b0c10" stroke="#2a2c34" transform="rotate(45 600.0 14)"/>
+<circle class="d" cx="600.0" cy="14" r="2" fill="#9fc7ff"/>
+</svg>
