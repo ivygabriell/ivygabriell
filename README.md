@@ -20,16 +20,16 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 ### Projetos
 
 <p align="center">
-  <img src="./assets/card-ivypay-top.svg" width="48%" align="top" alt="IvyPay, projeto em destaque, em desenvolvimento. O código ainda não foi publicado; detalhes, tecnologias e link entram aqui em breve."/>
-  <a href="https://github.com/ivygabriell/IvyBanking" title="IvyBanking"><img src="./assets/card-ivybanking-top.svg" width="48%" align="top" alt="IvyBanking, em desenvolvimento: projeto de estudo de POO em Java que simula um banco digital"/></a>
+  <a href="https://github.com/ivygabriell/IvyPay" title="IvyPay"><img src="./assets/card-ivypay-top.svg" width="48%" align="top" alt="IvyPay, gateway de pagamentos em início de desenvolvimento, com código em breve"/></a>
+  <a href="https://github.com/ivygabriell/IvyBanking" title="IvyBanking"><img src="./assets/card-ivybanking-top.svg" width="48%" align="top" alt="IvyBanking, em desenvolvimento: réplica de um banco digital, feita para estudar orientação a objetos em Java"/></a>
   <br/>
-  <img src="./assets/card-ivypay-a.svg" width="24%" align="top" alt="IvyPay em breve"/><img src="./assets/card-ivypay-b.svg" width="24%" align="top" alt="Repositório do IvyPay ainda não publicado"/>
+  <img src="./assets/card-ivypay-a.svg" width="24%" align="top" alt="Código do IvyPay em breve"/><a href="https://github.com/ivygabriell/IvyPay" title="Repositório do IvyPay"><img src="./assets/card-ivypay-b.svg" width="24%" align="top" alt="Repositório do IvyPay"/></a>
   <a href="https://github.com/ivygabriell/IvyBanking" title="Código do IvyBanking"><img src="./assets/card-ivybanking-a.svg" width="24%" align="top" alt="Ver código do IvyBanking"/></a><a href="https://github.com/ivygabriell/IvyBanking#sobre-o-projeto" title="Sobre o IvyBanking"><img src="./assets/card-ivybanking-b.svg" width="24%" align="top" alt="Sobre o IvyBanking"/></a>
   <br/><br/>
-  <img src="./assets/card-ivyrisk-top.svg" width="48%" align="top" alt="IvyRisk, em desenvolvimento. O código ainda não foi publicado; detalhes, tecnologias e link entram aqui em breve."/>
-  <a href="https://github.com/ivygabriell/AI-Development" title="AI Development"><img src="./assets/card-aidev-top.svg" width="48%" align="top" alt="AI Development: método de desenvolvimento com IA para o Claude Code, com teste primeiro e um PR por tarefa"/></a>
+  <a href="https://github.com/ivygabriell/IvyRisk" title="IvyRisk"><img src="./assets/card-ivyrisk-top.svg" width="48%" align="top" alt="IvyRisk, motor antifraude em início de desenvolvimento, com código em breve"/></a>
+  <a href="https://github.com/ivygabriell/AI-Development" title="AI Development"><img src="./assets/card-aidev-top.svg" width="48%" align="top" alt="AI Development: fluxo de desenvolvimento com IA e orquestração de agentes no Claude Code"/></a>
   <br/>
-  <img src="./assets/card-ivyrisk-a.svg" width="24%" align="top" alt="IvyRisk em breve"/><img src="./assets/card-ivyrisk-b.svg" width="24%" align="top" alt="Código do IvyRisk ainda não publicado"/>
+  <img src="./assets/card-ivyrisk-a.svg" width="24%" align="top" alt="Código do IvyRisk em breve"/><a href="https://github.com/ivygabriell/IvyRisk" title="Repositório do IvyRisk"><img src="./assets/card-ivyrisk-b.svg" width="24%" align="top" alt="Repositório do IvyRisk"/></a>
   <a href="https://github.com/ivygabriell/AI-Development" title="Código do AI Development"><img src="./assets/card-aidev-a.svg" width="24%" align="top" alt="Ver código do AI Development"/></a><a href="https://github.com/ivygabriell/AI-Development#como-usar" title="Como usar o AI Development"><img src="./assets/card-aidev-b.svg" width="24%" align="top" alt="Como usar o AI Development"/></a>
 </p>
 

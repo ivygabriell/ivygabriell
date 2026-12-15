@@ -20,9 +20,9 @@
 <rect x="24" y="24" width="52" height="52" rx="14" fill="url(#tile)"/>
 <rect x="24.5" y="24.5" width="51" height="51" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
 <g transform="translate(24 24)"><g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M26 12 L38 16.5 V26 C38 33 33 38 26 41 C19 38 14 33 14 26 V16.5 Z"/><path d="M26 20 V28"/></g><circle cx="26" cy="33" r="1.6" fill="#ffffff"/></g>
-<text x="92" y="44" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#6c6f78">NOVO PROJETO</text>
+<text x="92" y="44" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#6c6f78">MOTOR ANTIFRAUDE</text>
 <text x="92" y="67" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-.4" fill="#cdb4ff">IvyRisk</text>
 <line x1="24" y1="88" x2="276" y2="88" stroke="#1f2027"/>
-<text x="24" y="106" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">Código ainda não publicado. Detalhes,</text><text x="24" y="124" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">tecnologias e link entram aqui em breve.</text>
+<text x="24" y="106" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">Motor antifraude em início de</text><text x="24" y="124" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">desenvolvimento. Código em breve.</text>
 <g transform="translate(170 12)"><rect width="110" height="20" rx="10" fill="#2a110b" stroke="#f08a3c" stroke-opacity=".35"/><circle class="dot" cx="11" cy="10" r="3" fill="#f08a3c"/><text x="20" y="13.6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" letter-spacing=".3" fill="#f08a3c">EM DESENVOLVIMENTO</text></g>
 </svg>
