@@ -37,24 +37,23 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 ### Linguagens e ferramentas
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,sqlite,docker,elasticsearch,postman,git,github,nodejs&theme=dark&perline=11" alt="Java, Spring Boot, PostgreSQL, MySQL, SQLite, Docker, Elasticsearch, Postman, Git, GitHub e Node.js"/>
-</a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,spring,react,mysql,postgres,sqlite&theme=dark&perline=11" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Spring Boot, React, MySQL, PostgreSQL e SQLite"/></a>
 <br/>
-<img src="./assets/stack-extra.svg" alt="Oracle, gRPC, Kibana, Jira, Claude Code e MCP"/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=elasticsearch,git,github,docker,linux,postman&theme=dark&perline=11" alt="Elasticsearch, Git, GitHub, Docker, Linux e Postman"/></a>&nbsp;&nbsp;<img src="./assets/stack-extra.svg" alt="Kibana, Jira, Claude Code e MCP"/>
 
 <br/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Com o que trabalho
+### Competências
 
-- **Linguagem:** Java 17/21+
-- **Frameworks e APIs:** Spring Boot, REST APIs, gRPC
-- **Bancos de dados:** SQL, PostgreSQL, MySQL, Oracle, SQLite
-- **Ferramentas e observabilidade:** Docker, Git, GitHub, Postman, Elasticsearch, Kibana, Jira
-- **IA no desenvolvimento:** LLMs, Prompt Engineering, Context Engineering, RAG, AI Agents, arquitetura de agentes de IA, Agent Harness Engineering, Spec-Driven Development, Agentic Coding, Claude Code, MCP
-- **Práticas:** SOLID, Scrum, Kanban
+- **Linguagens:** Java 17/21+, Python, SQL, JavaScript, TypeScript, HTML, CSS
+- **Engenharia de Software:** Orientação a Objetos, SOLID, Design Patterns, REST APIs
+- **Banco de Dados:** MySQL, PostgreSQL, SQLite, Elasticsearch
+- **Frameworks:** Spring Boot, React
+- **Ferramentas e DevOps:** Git, GitHub, Docker, Linux, Postman, Kibana
+- **Metodologias Ágeis:** Scrum, Kanban, Jira
+- **IA Aplicada:** LLMs, Prompt Engineering, Context Engineering, RAG, AI Agents, Arquitetura de Agentes de IA, Agent Harness Engineering, Agentic Coding, Claude Code, MCP, IA aplicada ao desenvolvimento de software
 - **Idiomas:** Português e Inglês
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
