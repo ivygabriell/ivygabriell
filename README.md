@@ -17,13 +17,13 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 🚀 Projeto em destaque
+### Projeto em destaque
 
 <img src="./assets/ivypay.svg" width="100%" alt="IvyPay — projeto em destaque, em desenvolvimento. O código ainda não foi publicado; a descrição, as funcionalidades, as tecnologias e o link do repositório entram aqui quando ele estiver no GitHub."/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 🧰 Linguagens e ferramentas
+### Linguagens e ferramentas
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,sqlite,docker,elasticsearch,postman,git,github&theme=dark&perline=10" alt="Java, Spring Boot, PostgreSQL, MySQL, SQLite, Docker, Elasticsearch, Postman, Git e GitHub"/>
@@ -33,7 +33,7 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 🏗️ Com o que trabalho
+### Com o que trabalho
 
 - **Linguagem:** Java 17/21+
 - **Frameworks e APIs:** Spring Boot, REST APIs, gRPC
@@ -44,7 +44,7 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 📌 Mais projetos
+### Mais projetos
 
 | Projeto | Stack |
 |---|---|
@@ -53,7 +53,7 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 📫 Vamos conversar
+### Vamos conversar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2C4CFD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivygabriel/)
 [![Email](https://img.shields.io/badge/Email-0b0c10?style=for-the-badge&logo=icloud&logoColor=9fc7ff)](mailto:ivy.gabriel@icloud.com)
