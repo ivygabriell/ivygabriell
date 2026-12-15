@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="152" viewBox="0 0 300 152" role="img" aria-label="IvyRisk">
+<defs>
+<radialGradient id="glow" cx="0.9" cy="0" r="0.95"><stop offset="0" stop-color="#a06bff" stop-opacity="0.16"/><stop offset="1" stop-color="#a06bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a06bff"/><stop offset="1" stop-color="#a06bff" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cdb4ff" stop-opacity="0"/><stop offset=".5" stop-color="#cdb4ff"/><stop offset="1" stop-color="#cdb4ff" stop-opacity="0"/></linearGradient>
+<style>
+.glow { animation: breathe 5s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .45; } }
+.edge { stroke-dasharray: 90 900; animation: edge 5s linear infinite; }
+@keyframes edge { from { stroke-dashoffset: 990; } to { stroke-dashoffset: 0; } }
+.dot { animation: dot 1.4s ease-in-out infinite; }
+@keyframes dot { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .edge { display: none; } }
+</style>
+</defs>
+<path d="M0.75 153V16.75A16 16 0 0 1 16.75 0.75H283.25A16 16 0 0 1 299.25 16.75V153" fill="#0b0c10" stroke="#1f2027"/>
+<path class="glow" d="M0.75 153V16.75A16 16 0 0 1 16.75 0.75H283.25A16 16 0 0 1 299.25 16.75V153" fill="url(#glow)"/>
+<path class="edge" d="M0.75 153V16.75A16 16 0 0 1 16.75 0.75H283.25A16 16 0 0 1 299.25 16.75V153" fill="none" stroke="url(#beam)" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="24" y="24" width="52" height="52" rx="14" fill="url(#tile)"/>
+<rect x="24.5" y="24.5" width="51" height="51" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity=".18"/>
+<g transform="translate(24 24)"><g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M26 12 L38 16.5 V26 C38 33 33 38 26 41 C19 38 14 33 14 26 V16.5 Z"/><path d="M26 20 V28"/></g><circle cx="26" cy="33" r="1.6" fill="#ffffff"/></g>
+<text x="92" y="44" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#6c6f78">NOVO PROJETO</text>
+<text x="92" y="67" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-.4" fill="#cdb4ff">IvyRisk</text>
+<line x1="24" y1="88" x2="276" y2="88" stroke="#1f2027"/>
+<text x="24" y="106" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">Código ainda não publicado. Detalhes,</text><text x="24" y="124" font-family="'Inter Tight', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6a9b2">tecnologias e link entram aqui em breve.</text>
+<g transform="translate(170 12)"><rect width="110" height="20" rx="10" fill="#2a110b" stroke="#f08a3c" stroke-opacity=".35"/><circle class="dot" cx="11" cy="10" r="3" fill="#f08a3c"/><text x="20" y="13.6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" letter-spacing=".3" fill="#f08a3c">EM DESENVOLVIMENTO</text></g>
+</svg>
