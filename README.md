@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Backend · Java & Spring Boot · AI-Assisted Development · APIs & Integrations"/>
+  <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/hero-mobile.svg"/><img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Backend · Java & Spring Boot · AI-Assisted Development · APIs & Integrations"/></picture>
 </div>
 
 <br/>
@@ -20,26 +20,19 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 ### Projetos
 
 <p align="center">
-  <a href="https://github.com/ivygabriell/IvyPay" title="IvyPay"><img src="./assets/card-ivypay-top.svg" width="36%" align="top" alt="IvyPay, gateway de pagamentos em início de desenvolvimento, com código em breve"/></a>
-  <a href="https://github.com/ivygabriell/IvyBanking" title="IvyBanking"><img src="./assets/card-ivybanking-top.svg" width="36%" align="top" alt="IvyBanking, em desenvolvimento: réplica de um banco digital, feita para estudar orientação a objetos em Java"/></a>
-  <br/>
-  <img src="./assets/card-ivypay-a.svg" width="18%" align="top" alt="Código do IvyPay em breve"/><a href="https://github.com/ivygabriell/IvyPay" title="Repositório do IvyPay"><img src="./assets/card-ivypay-b.svg" width="18%" align="top" alt="Repositório do IvyPay"/></a>
-  <a href="https://github.com/ivygabriell/IvyBanking" title="Código do IvyBanking"><img src="./assets/card-ivybanking-a.svg" width="18%" align="top" alt="Ver código do IvyBanking"/></a><a href="https://github.com/ivygabriell/IvyBanking#sobre-o-projeto" title="Sobre o IvyBanking"><img src="./assets/card-ivybanking-b.svg" width="18%" align="top" alt="Sobre o IvyBanking"/></a>
-  <br/><br/>
-  <a href="https://github.com/ivygabriell/IvyRisk" title="IvyRisk"><img src="./assets/card-ivyrisk-top.svg" width="36%" align="top" alt="IvyRisk, motor antifraude em início de desenvolvimento, com código em breve"/></a>
-  <a href="https://github.com/ivygabriell/IvyAIDevelopment" title="IvyAIDevelopment"><img src="./assets/card-ivyaidev-top.svg" width="36%" align="top" alt="IvyAIDevelopment: fluxo de desenvolvimento com IA e orquestração de agentes no Claude Code"/></a>
-  <br/>
-  <img src="./assets/card-ivyrisk-a.svg" width="18%" align="top" alt="Código do IvyRisk em breve"/><a href="https://github.com/ivygabriell/IvyRisk" title="Repositório do IvyRisk"><img src="./assets/card-ivyrisk-b.svg" width="18%" align="top" alt="Repositório do IvyRisk"/></a>
-  <a href="https://github.com/ivygabriell/IvyAIDevelopment" title="Código do IvyAIDevelopment"><img src="./assets/card-ivyaidev-a.svg" width="18%" align="top" alt="Ver código do IvyAIDevelopment"/></a><a href="https://github.com/ivygabriell/IvyAIDevelopment#como-usar" title="Como usar o IvyAIDevelopment"><img src="./assets/card-ivyaidev-b.svg" width="18%" align="top" alt="Como usar o IvyAIDevelopment"/></a>
+  <a href="https://github.com/ivygabriell/IvyPay" title="IvyPay"><img src="./assets/projeto-ivypay.svg" alt="IvyPay: gateway de pagamentos em início de desenvolvimento, com código em breve"/></a>
+  <a href="https://github.com/ivygabriell/IvyBanking" title="IvyBanking"><img src="./assets/projeto-ivybanking.svg" alt="IvyBanking: réplica de um banco digital, feita para estudar orientação a objetos em Java, em desenvolvimento"/></a>
+  <a href="https://github.com/ivygabriell/IvyRisk" title="IvyRisk"><img src="./assets/projeto-ivyrisk.svg" alt="IvyRisk: motor antifraude em início de desenvolvimento, com código em breve"/></a>
+  <a href="https://github.com/ivygabriell/IvyAIDevelopment" title="IvyAIDevelopment"><img src="./assets/projeto-ivyaidev.svg" alt="IvyAIDevelopment: fluxo de desenvolvimento com IA e orquestração de agentes no Claude Code"/></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### Linguagens e ferramentas
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,spring,react,mysql,postgres,sqlite&theme=dark&perline=11" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Spring Boot, React, MySQL, PostgreSQL e SQLite"/></a>
+<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/stack-mobile.svg"/><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,spring,react,mysql,postgres,sqlite&theme=dark&perline=11" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Spring Boot, React, MySQL, PostgreSQL e SQLite"/></picture></a>
 <br/>
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=elasticsearch,git,github,docker,linux,postman&theme=dark&perline=11" alt="Elasticsearch, Git, GitHub, Docker, Linux e Postman"/></a>&nbsp;&nbsp;<img src="./assets/stack-extra.svg" alt="Kibana, Jira, Claude Code e MCP"/>
+<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="https://skillicons.dev/icons?i=elasticsearch,git,github,docker,linux,postman&theme=dark&perline=11" alt="Elasticsearch, Git, GitHub, Docker, Linux e Postman"/></picture></a>&nbsp;&nbsp;<picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="./assets/stack-extra.svg" alt="Kibana, Jira, Claude Code e MCP"/></picture>
 
 <br/>
 
@@ -66,4 +59,4 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 <br/>
 
-<img src="./assets/rodape-pixel.svg" width="100%" alt="Boneco pixelado de Ivy Gabriel dando tchau e dizendo: vamos construir algo juntos?"/>
+<picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/rodape-pixel-mobile.svg"/><img src="./assets/rodape-pixel.svg" width="100%" alt="Boneco pixelado de Ivy Gabriel dando tchau e dizendo: vamos construir algo juntos?"/></picture>
