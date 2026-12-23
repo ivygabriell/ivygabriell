@@ -1,5 +1,5 @@
 <div align="center">
-  <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/hero-mobile.svg"/><img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Full-Stack · Java & Spring Boot · React · Angular · AI-Assisted Development · APIs & Integrations"/></picture>
+  <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/hero-mobile.svg"/><img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Full-Stack · Spring Boot, React & Angular · AI-Assisted Development · APIs & Integrations"/></picture>
 </div>
 
 <br/>
