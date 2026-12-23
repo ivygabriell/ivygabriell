@@ -4,7 +4,7 @@
 
 <br/>
 
-Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento full stack com **Java** e **Spring Boot**. Atuo como Analista de TI na NEXSION desde março de 2026, na sustentação de APIs e integrações: investigo e resolvo incidentes analisando logs no Postman e no Kibana, acompanho a homologação, a certificação e a integração de clientes desenvolvedores e conduzo dailys. Uso LLMs e agentes de IA no dia a dia para otimizar análises e o próprio desenvolvimento de software.
+Full-Stack Developer e estudante de Engenharia de Software na Uninter, com foco em desenvolvimento backend com **Java** e **Spring Boot**. Atuo como Analista de TI na NEXSION desde março de 2026, na sustentação de APIs e integrações: investigo e resolvo incidentes analisando logs no Postman e no Kibana, acompanho a homologação, a certificação e a integração de clientes desenvolvedores e conduzo dailys. Uso LLMs e agentes de IA no dia a dia para otimizar análises e o próprio desenvolvimento de software.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
