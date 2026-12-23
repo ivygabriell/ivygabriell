@@ -1,10 +1,10 @@
 <div align="center">
-  <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/hero-mobile.svg"/><img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Backend · Java & Spring Boot · AI-Assisted Development · APIs & Integrations"/></picture>
+  <picture><source media="(max-width: 600px), (min-width: 768px) and (max-width: 900px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/hero-mobile.svg"/><img src="./assets/hero.svg" width="100%" alt="Ivy Gabriel, Software Engineer · Full-Stack · Java & Spring Boot · React · Angular · AI-Assisted Development · APIs & Integrations"/></picture>
 </div>
 
 <br/>
 
-Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento backend com **Java** e **Spring Boot**. Atuo como Analista de TI na NEXSION desde março de 2025, na sustentação de APIs e integrações: investigo e resolvo incidentes analisando logs no Postman e no Kibana, acompanho a homologação, a certificação e a integração de clientes desenvolvedores e conduzo dailys. Uso LLMs e agentes de IA no dia a dia para otimizar análises e o próprio desenvolvimento de software.
+Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento full stack com **Java** e **Spring Boot**. Atuo como Analista de TI na NEXSION desde março de 2026, na sustentação de APIs e integrações: investigo e resolvo incidentes analisando logs no Postman e no Kibana, acompanho a homologação, a certificação e a integração de clientes desenvolvedores e conduzo dailys. Uso LLMs e agentes de IA no dia a dia para otimizar análises e o próprio desenvolvimento de software.
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
