@@ -30,9 +30,11 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 
 ### Linguagens e ferramentas
 
-<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/stack-mobile.svg"/><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,spring,react,mysql,postgres,sqlite&theme=dark&perline=11" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Spring Boot, React, MySQL, PostgreSQL e SQLite"/></picture></a>
+<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/stack-mobile.svg"/><img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css,spring,react,angular&theme=dark&perline=9" alt="Java, Python, JavaScript, TypeScript, HTML, CSS, Spring Boot, React e Angular"/></picture></a>
 <br/>
-<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="https://skillicons.dev/icons?i=elasticsearch,git,github,docker,linux,postman&theme=dark&perline=11" alt="Elasticsearch, Git, GitHub, Docker, Linux e Postman"/></picture></a>&nbsp;&nbsp;<picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="./assets/stack-extra.svg" alt="Kibana, Jira, Claude Code e MCP"/></picture>
+<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,elasticsearch,git,github,githubactions,docker&theme=dark&perline=9" alt="MySQL, PostgreSQL, SQLite, Elasticsearch, Git, GitHub, GitHub Actions (CI/CD) e Docker"/></picture></a>
+<br/>
+<a href="https://skillicons.dev"><picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="https://skillicons.dev/icons?i=linux,postman&theme=dark&perline=9" alt="Linux e Postman"/></picture></a>&nbsp;&nbsp;<picture><source media="(max-width: 1060px)" srcset="https://raw.githubusercontent.com/ivygabriell/ivygabriell/main/assets/vazio.svg"/><img src="./assets/stack-extra.svg" alt="JUnit, Mockito, Kibana, Jira, Claude Code e MCP"/></picture>
 
 <br/>
 
@@ -41,13 +43,13 @@ Estudante de Engenharia de Software na Uninter, com foco em desenvolvimento back
 ### Competências
 
 - **Linguagens:** Java 17/21+, Python, SQL, JavaScript, TypeScript, HTML, CSS
-- **Engenharia de Software:** Orientação a Objetos, SOLID, Design Patterns, REST APIs
+- **Engenharia de Software:** Orientação a Objetos, SOLID, Testes Unitários, REST APIs
 - **Banco de Dados:** MySQL, PostgreSQL, SQLite, Elasticsearch
-- **Frameworks:** Spring Boot, React
-- **Ferramentas e DevOps:** Git, GitHub, Docker, Linux, Postman, Kibana
-- **Metodologias Ágeis:** Scrum, Kanban, Jira
-- **IA Aplicada:** LLMs, Prompt Engineering, Context Engineering, RAG, AI Agents, Arquitetura de Agentes de IA, Agent Harness Engineering, Agentic Coding, Claude Code, MCP, IA aplicada ao desenvolvimento de software
-- **Idiomas:** Português e Inglês
+- **Frameworks:** Spring Boot, React, Angular, JUnit, Mockito
+- **Ferramentas e DevOps:** Git, GitHub, CI/CD, Docker, Linux, Postman, Kibana
+- **Metodologias e Gestão:** Scrum, Kanban, Jira
+- **IA Aplicada:** LLMs, Prompt e Context Engineering, RAG, Embeddings, Fine-tuning, Agentes de IA (arquitetura e harness), MCP, Agentic Coding (Claude Code)
+- **Idiomas:** Português (nativo) e Inglês (intermediário)
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
